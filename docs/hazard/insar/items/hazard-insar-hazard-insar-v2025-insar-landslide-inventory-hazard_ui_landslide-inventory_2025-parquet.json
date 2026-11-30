@@ -1,0 +1,86 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "id": "hazard-insar-hazard-insar-v2025-insar-landslide-inventory-hazard_ui_landslide-inventory_2025-parquet",
+  "collection": "hazard/insar",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          5.9559,
+          45.8183
+        ],
+        [
+          10.4923,
+          45.8183
+        ],
+        [
+          10.4923,
+          47.8084
+        ],
+        [
+          5.9559,
+          47.8084
+        ],
+        [
+          5.9559,
+          45.8183
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    5.9559,
+    45.8183,
+    10.4923,
+    47.8084
+  ],
+  "properties": {
+    "title": "hazard_UI_landslide-inventory_2025.parquet",
+    "datetime": "2026-11-30T17:32:16Z",
+    "created": "2026-11-30T17:32:16Z",
+    "providers": [
+      {
+        "name": "Bundesamt für Umwelt (BAFU)",
+        "roles": [
+          "producer",
+          "licensor"
+        ],
+        "url": "https://www.bafu.admin.ch"
+      }
+    ]
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "./items/hazard-insar-hazard-insar-v2025-insar-landslide-inventory-hazard_ui_landslide-inventory_2025-parquet.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "hazard_ui_landslide-inventory_2025-parquet": {
+      "href": "https://data.bafu.admin.ch/download/hazard/insar/v2025/insar-landslide-inventory/hazard_UI_landslide-inventory_2025.parquet",
+      "type": "application/parquet",
+      "title": "hazard_UI_landslide-inventory_2025.parquet",
+      "roles": [
+        "data"
+      ]
+    }
+  }
+}
