@@ -388,8 +388,14 @@
       "href": "./items/water-observations-water-observations-live-data-2026.json",
       "type": "application/geo+json",
       "title": "2026"
+    },
+    {
+      "rel": "item",
+      "href": "./items/water-observations-water-observations-live-data-2027.json",
+      "type": "application/geo+json",
+      "title": "2027"
     }
   ],
-  "bafu:generated_at": "2026-12-31T13:33:32Z",
-  "bafu:item_count": 58
+  "bafu:generated_at": "2027-01-01T14:00:56Z",
+  "bafu:item_count": 59
 }
