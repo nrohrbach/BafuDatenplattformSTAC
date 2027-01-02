@@ -39,7 +39,7 @@
   "properties": {
     "title": "2027",
     "datetime": "2027-01-01T00:00:00Z",
-    "created": "2027-01-01T14:00:56Z",
+    "created": "2027-01-02T12:42:03Z",
     "providers": [
       {
         "name": "Bundesamt für Umwelt (BAFU)",
@@ -78,6 +78,14 @@
       "href": "https://data.bafu.admin.ch/download/water/observations/live/data/2027/water_observations_2027_data_10min_mean_202701.csv.gz",
       "type": "application/gzip",
       "title": "water_observations_2027_data_10min_mean_202701.csv.gz",
+      "roles": [
+        "data"
+      ]
+    },
+    "water_observations_2027_data_1day_mean_202701-csv-gz": {
+      "href": "https://data.bafu.admin.ch/download/water/observations/live/data/2027/water_observations_2027_data_1day_mean_202701.csv.gz",
+      "type": "application/gzip",
+      "title": "water_observations_2027_data_1day_mean_202701.csv.gz",
       "roles": [
         "data"
       ]
